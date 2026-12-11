@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/muhammadaldy198/frozen-nod-9142/rank.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29)
 [![reward](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/muhammadaldy198/frozen-nod-9142/reward.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29)
 
-Redo6 entry program for the Phone Dies at 1% bounty on make.fun. Running it writes one line to /output/entry.txt: the phone dies mid-video-call and leaves a frozen nod behind, so the boss keeps agreeing with a question that was never heard. The death itself is the picture, not a search party afterwards. Running the tests checks the 1-to-140 character gate and the exact output text.
+Redo6 entry program for the Phone Dies at 1% bounty on make.fun. Running it writes one line to /output/entry.txt: the phone dies mid-video-call and leaves a frozen nod behind, so the boss keeps agreeing with a question that was never heard. The death itself is the picture, not a search party afterwards. Running the tests checks the 1-to-140 character gate and the exact output text. The entry text is deliberately short, spoken in one breath, and ends on the unheard question with nothing after it.
 
 ## Run it
 

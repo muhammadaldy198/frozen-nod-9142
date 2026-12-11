@@ -37,9 +37,12 @@ def test_line_shape() -> None:
     assert "1%" in LINE
     assert "mid-video-call" in LINE
     assert "frozen frame" in LINE
+    assert "nodding" in LINE
+    assert "never heard" in LINE
     assert LINE.endswith("heard.")
     assert "ghost" not in LINE
     assert "driver" not in LINE
+    assert "circling" not in LINE
 
 
 def test_program_output_matches() -> None:
