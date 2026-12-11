@@ -35,6 +35,8 @@ def gate_ok(text: str) -> bool:
 def test_line_shape() -> None:
     assert gate_ok(LINE)
     assert "1%" in LINE
+    assert "mid-video-call" in LINE
+    assert "frozen frame" in LINE
     assert LINE.endswith("heard.")
     assert "ghost" not in LINE
     assert "driver" not in LINE
