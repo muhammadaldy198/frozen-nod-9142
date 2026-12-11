@@ -1,9 +1,13 @@
 """Gate checks for the 1% frozen-frame line.
 
-The line is judged on the sealed 1-to-140 character gate. These checks
-read the exact text the program writes, confirm the one-line shape, and
-confirm the death event stays in the final clause: a frozen frame still
-nodding at a question that was never heard, with nothing after it.
+The judged text must pass the sealed gate: UTF-8, one line, between
+one and one hundred forty characters, never only white space. These
+checks read the exact text the program writes to the output path,
+confirm the one-line shape, and confirm the death event stays in the
+final clause: a frozen frame still nodding at a question that was
+never heard, with nothing written after that final word. Banned
+leftovers from earlier drafts are checked for explicitly, so a future
+edit cannot quietly bring back the circling-driver ending.
 """
 
 import subprocess
@@ -51,7 +55,14 @@ def test_program_output_matches() -> None:
     assert gate_ok(produced)
 
 
+def test_spoken_shape() -> None:
+    words = LINE.replace(".", "").split()
+    assert 15 <= len(words) <= 30
+    assert LINE.count(",") == 1
+
+
 if __name__ == "__main__":
     test_line_shape()
     test_program_output_matches()
+    test_spoken_shape()
     print("redo6 gate checks passed;", len(LINE), "chars")
